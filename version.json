@@ -1,5 +1,5 @@
 {
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.1.0",
   "updateUrl": "https://github.com/telepisodes/sflixapp/releases/latest",
   "forceUpdate": false,
   "changelog": "SFlix initial push. 🎉 New Features:\n• Added episode streaming support\n• Improved search functionality\n• Fixed poster overflow issues\n\n🐛 Bug Fixes:\n• Fixed season list navigation\n• Fixed movie detail page layout"
